@@ -34,7 +34,13 @@ totsize: stores the sum of all the sizes on hard disk of the files in root_path.
 ## Methods
 
 root_path.preprocess_tree(input_treeName, output_treeName = None, output_fileName = None, max_clusters = 70, masking_length = 10)
-
-will process the trees
+Arguments:
+input_treeName: string, name of the tree in the TFile
+output_treeName: string, name of the tree created by the preprocessing
+output_fileName: string, name of the output file
+max_clusters: integer, better to choose a big value, it is a parameter that is present here only because of implementation limitations of rootpy
+masking_length: integer, the length of the sequences of clusters that one wants to feed the neural net with.
+will process a tree according to the TreeProcessing function (see TreeProcessing.py)
+in its original state, among other variables, it will produce normalized clusters sequence variables with masking and
 
 
