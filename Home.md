@@ -91,6 +91,32 @@ A method that returns a generator that yields chunks of data, it is useful to no
 
 
 
+# clean_file_tree class.
+
+## Attributes:
+
+* branches: numpy dtype, an array with the names and types of all the variables in the tree
+
+* ENTRIES: integer, number of events in the tree
+
+* vars_dic: dictionnary, a dictionnary of type: {'scalar': [...], 'tuple': [...]}. in 'scalar' are stored the scalar variables, and in 'tuple' are stored all the variables that are tuples or ntuples.
+
+* tree: ROOT.TTree, stores the root tree.
+
+* MAX_ENTRIES: integer, maximum number of event per batch. useful for dividing any processing into batches
+
+* MAX_SIZE: float, maximum size of file (in GB). useful to divide any processing into batches
+
+## Methods
+
+### clean_file_tree.array_generator(self, chunk_size, branches = None, as_df = False)
+
+### clean_file_tree.write_csv
+
+### clean_file_tree.batching_jobs
+
+### clean_file_tree.job_definition
+
 
 
 
